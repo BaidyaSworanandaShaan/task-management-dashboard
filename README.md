@@ -2,6 +2,13 @@
 
 A task management dashboard built with React, TypeScript and TanStack. You can search, filter, sort, page through, create, edit and delete tasks against a mock REST API.
 
+## Live demo
+
+- **App:** https://task-management-dashboard-umber.vercel.app (Vercel)
+- **API:** https://taskboard-api-g4zq.onrender.com/tasks (Render)
+
+The API runs on Render's free plan, so it sleeps when idle and the first request can take up to a minute. Data resets to the seed whenever the API restarts.
+
 ## Tech stack
 
 - **React 19** and **TypeScript** (strict), built with **Vite**
