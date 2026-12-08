@@ -1,0 +1,572 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Set up CI pipeline for pull requests",
+      "description": "Run type-check, lint and unit tests on every PR. Block merges on failure.",
+      "status": "todo",
+      "priority": "medium",
+      "dueDate": "2027-01-05",
+      "assigneeId": 1,
+      "createdAt": "2026-10-22T02:54:00.000Z",
+      "updatedAt": "2026-11-18T10:42:30.912Z"
+    },
+    {
+      "id": 2,
+      "title": "Design empty states for the projects page",
+      "description": "Cover first-run, no search results and archived-only cases.",
+      "status": "done",
+      "priority": "urgent",
+      "dueDate": "2026-12-06",
+      "assigneeId": 1,
+      "createdAt": "2026-11-09T21:59:00.000Z",
+      "updatedAt": "2026-11-30T18:15:59.429Z"
+    },
+    {
+      "id": 3,
+      "title": "Migrate auth tokens to httpOnly cookies",
+      "description": "Remove tokens from localStorage and update the refresh flow.",
+      "status": "todo",
+      "priority": "low",
+      "dueDate": "2026-12-27",
+      "assigneeId": 6,
+      "createdAt": "2026-11-13T03:01:00.000Z",
+      "updatedAt": "2026-11-13T03:01:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Write onboarding checklist for new hires",
+      "description": "Accounts, repo access, local setup and first-week reading list.",
+      "status": "todo",
+      "priority": "high",
+      "dueDate": "2026-12-15",
+      "assigneeId": 1,
+      "createdAt": "2026-11-30T23:18:00.000Z",
+      "updatedAt": "2026-12-06T22:23:05.729Z"
+    },
+    {
+      "id": 5,
+      "title": "Fix date picker timezone offset",
+      "description": "Due dates saved one day early for users west of UTC.",
+      "status": "done",
+      "priority": "medium",
+      "dueDate": "2026-12-25",
+      "assigneeId": 8,
+      "createdAt": "2026-11-23T22:24:00.000Z",
+      "updatedAt": "2026-12-05T00:51:39.706Z"
+    },
+    {
+      "id": 6,
+      "title": "Add pagination to the audit log endpoint",
+      "description": "Cursor-based pagination with a max page size of 100.",
+      "status": "done",
+      "priority": "high",
+      "dueDate": "2026-12-23",
+      "assigneeId": 1,
+      "createdAt": "2026-11-05T23:46:00.000Z",
+      "updatedAt": "2026-11-26T06:14:38.363Z"
+    },
+    {
+      "id": 7,
+      "title": "Prepare Q1 roadmap review deck",
+      "description": "Summarise shipped work, slipped items and proposed priorities.",
+      "status": "done",
+      "priority": "urgent",
+      "dueDate": "2026-12-08",
+      "assigneeId": 4,
+      "createdAt": "2026-11-29T00:35:00.000Z",
+      "updatedAt": "2026-12-06T21:20:17.305Z"
+    },
+    {
+      "id": 8,
+      "title": "Investigate slow dashboard load on Safari",
+      "description": "LCP is ~4s on Safari 18. Profile and identify the bottleneck.",
+      "status": "todo",
+      "priority": "high",
+      "dueDate": "2026-12-03",
+      "assigneeId": 8,
+      "createdAt": "2026-10-30T20:23:00.000Z",
+      "updatedAt": "2026-10-30T20:23:00.000Z"
+    },
+    {
+      "id": 9,
+      "title": "Create API contract for notifications service",
+      "description": "OpenAPI spec with request/response examples for each endpoint.",
+      "status": "todo",
+      "priority": "low",
+      "dueDate": "2027-01-01",
+      "assigneeId": 7,
+      "createdAt": "2026-11-12T19:48:00.000Z",
+      "updatedAt": "2026-11-29T02:50:16.607Z"
+    },
+    {
+      "id": 10,
+      "title": "Refactor billing settings form",
+      "description": "Split the 900-line component and move validation into a schema.",
+      "status": "todo",
+      "priority": "urgent",
+      "dueDate": "2027-01-08",
+      "assigneeId": 1,
+      "createdAt": "2026-11-27T03:28:00.000Z",
+      "updatedAt": "2026-11-27T03:28:00.000Z"
+    },
+    {
+      "id": 11,
+      "title": "Update dependency versions",
+      "description": "Patch-level updates plus React Query minor upgrade.",
+      "status": "done",
+      "priority": "low",
+      "dueDate": "2026-12-19",
+      "assigneeId": 8,
+      "createdAt": "2026-11-17T01:24:00.000Z",
+      "updatedAt": "2026-12-06T22:18:53.505Z"
+    },
+    {
+      "id": 12,
+      "title": "Accessibility audit of the checkout flow",
+      "description": "Keyboard navigation, focus order and screen reader labels.",
+      "status": "in_progress",
+      "priority": "low",
+      "dueDate": "2027-01-08",
+      "assigneeId": 3,
+      "createdAt": "2026-11-15T01:14:00.000Z",
+      "updatedAt": "2026-11-28T19:17:46.226Z"
+    },
+    {
+      "id": 13,
+      "title": "Define SLOs for the public API",
+      "description": "Availability and p95 latency targets with alerting thresholds.",
+      "status": "in_review",
+      "priority": "medium",
+      "dueDate": "2026-12-14",
+      "assigneeId": 1,
+      "createdAt": "2026-10-24T21:32:00.000Z",
+      "updatedAt": "2026-11-29T21:23:09.015Z"
+    },
+    {
+      "id": 14,
+      "title": "Usability test the new navigation",
+      "description": "Five sessions with existing customers; synthesise findings.",
+      "status": "done",
+      "priority": "high",
+      "dueDate": "2026-12-11",
+      "assigneeId": 1,
+      "createdAt": "2026-10-26T03:01:00.000Z",
+      "updatedAt": "2026-12-08T01:28:01.907Z"
+    },
+    {
+      "id": 15,
+      "title": "Add CSV export to reports",
+      "description": "Export the current filtered view, respecting column visibility.",
+      "status": "in_progress",
+      "priority": "high",
+      "dueDate": "2026-12-10",
+      "assigneeId": 10,
+      "createdAt": "2026-10-25T19:46:00.000Z",
+      "updatedAt": "2026-11-19T05:31:06.019Z"
+    },
+    {
+      "id": 16,
+      "title": "Clean up feature flags older than 90 days",
+      "description": "Remove dead code paths and archive the flags.",
+      "status": "todo",
+      "priority": "low",
+      "dueDate": "2026-12-15",
+      "assigneeId": 1,
+      "createdAt": "2026-11-24T18:55:00.000Z",
+      "updatedAt": "2026-11-24T18:55:00.000Z"
+    },
+    {
+      "id": 17,
+      "title": "Document release process",
+      "description": "Versioning, changelog, staging sign-off and rollback steps.",
+      "status": "in_progress",
+      "priority": "medium",
+      "dueDate": "2026-12-09",
+      "assigneeId": 7,
+      "createdAt": "2026-12-06T03:37:00.000Z",
+      "updatedAt": "2026-12-07T07:59:12.296Z"
+    },
+    {
+      "id": 18,
+      "title": "Implement rate limiting on login",
+      "description": "Five attempts per minute per IP and per account.",
+      "status": "in_progress",
+      "priority": "high",
+      "dueDate": "2026-12-15",
+      "assigneeId": 5,
+      "createdAt": "2026-11-27T23:15:00.000Z",
+      "updatedAt": "2026-12-06T00:56:30.270Z"
+    },
+    {
+      "id": 19,
+      "title": "Design dark mode colour tokens",
+      "description": "Extend the token set; check contrast ratios for all text styles.",
+      "status": "in_progress",
+      "priority": "medium",
+      "dueDate": "2026-12-23",
+      "assigneeId": 1,
+      "createdAt": "2026-11-15T02:01:00.000Z",
+      "updatedAt": "2026-12-02T06:05:35.941Z"
+    },
+    {
+      "id": 20,
+      "title": "Reduce bundle size of the admin app",
+      "description": "Route-level code splitting and replace moment with date-fns.",
+      "status": "in_review",
+      "priority": "medium",
+      "dueDate": "2026-12-18",
+      "assigneeId": 3,
+      "createdAt": "2026-11-08T01:55:00.000Z",
+      "updatedAt": "2026-12-03T06:37:43.775Z"
+    },
+    {
+      "id": 21,
+      "title": "Write E2E tests for task creation",
+      "description": "Happy path, validation errors and API failure.",
+      "status": "done",
+      "priority": "urgent",
+      "dueDate": "2026-12-15",
+      "assigneeId": 6,
+      "createdAt": "2026-11-22T02:58:00.000Z",
+      "updatedAt": "2026-12-05T06:32:41.698Z"
+    },
+    {
+      "id": 22,
+      "title": "Customer interview synthesis",
+      "description": "Tag themes from the last eight interviews in the research repo.",
+      "status": "in_progress",
+      "priority": "high",
+      "dueDate": "2026-12-25",
+      "assigneeId": 1,
+      "createdAt": "2026-11-26T18:58:00.000Z",
+      "updatedAt": "2026-12-04T16:55:35.316Z"
+    },
+    {
+      "id": 23,
+      "title": "Set up error monitoring alerts",
+      "description": "Page on-call for new error spikes above baseline.",
+      "status": "in_progress",
+      "priority": "high",
+      "dueDate": "2026-12-03",
+      "assigneeId": 6,
+      "createdAt": "2026-10-22T23:50:00.000Z",
+      "updatedAt": "2026-12-07T22:22:52.908Z"
+    },
+    {
+      "id": 24,
+      "title": "Fix flaky upload test",
+      "description": "Test times out intermittently on CI runners.",
+      "status": "done",
+      "priority": "urgent",
+      "dueDate": "2026-11-28",
+      "assigneeId": 4,
+      "createdAt": "2026-11-24T19:37:00.000Z",
+      "updatedAt": "2026-12-02T08:28:58.839Z"
+    },
+    {
+      "id": 25,
+      "title": "Plan database index review",
+      "description": "Identify slow queries from last month and propose indexes.",
+      "status": "in_review",
+      "priority": "medium",
+      "dueDate": "2026-12-13",
+      "assigneeId": 6,
+      "createdAt": "2026-10-22T00:42:00.000Z",
+      "updatedAt": "2026-11-26T13:37:24.036Z"
+    },
+    {
+      "id": 26,
+      "title": "Create component guidelines for forms",
+      "description": "Labels, helper text, error placement and spacing rules.",
+      "status": "done",
+      "priority": "high",
+      "dueDate": "2026-11-29",
+      "assigneeId": 2,
+      "createdAt": "2026-11-17T21:54:00.000Z",
+      "updatedAt": "2026-12-04T17:11:33.819Z"
+    },
+    {
+      "id": 27,
+      "title": "Add retry logic to webhook delivery",
+      "description": "Exponential backoff with a dead-letter queue after 5 attempts.",
+      "status": "done",
+      "priority": "high",
+      "dueDate": "2026-12-26",
+      "assigneeId": 2,
+      "createdAt": "2026-11-07T20:04:00.000Z",
+      "updatedAt": "2026-11-26T16:34:56.295Z"
+    },
+    {
+      "id": 28,
+      "title": "Review pricing page copy",
+      "description": "Align plan names with the billing system and legal terms.",
+      "status": "todo",
+      "priority": "high",
+      "dueDate": "2026-12-08",
+      "assigneeId": 7,
+      "createdAt": "2026-10-22T23:23:00.000Z",
+      "updatedAt": "2026-10-22T23:23:00.000Z"
+    },
+    {
+      "id": 29,
+      "title": "Investigate memory leak in worker",
+      "description": "Heap grows steadily over 24h under normal load.",
+      "status": "in_review",
+      "priority": "high",
+      "dueDate": "2026-12-16",
+      "assigneeId": 9,
+      "createdAt": "2026-11-16T19:51:00.000Z",
+      "updatedAt": "2026-12-01T07:24:16.144Z"
+    },
+    {
+      "id": 30,
+      "title": "Prototype keyboard shortcuts",
+      "description": "Command palette plus shortcuts for create, search and navigation.",
+      "status": "todo",
+      "priority": "low",
+      "dueDate": "2026-11-29",
+      "assigneeId": 10,
+      "createdAt": "2026-11-25T22:53:00.000Z",
+      "updatedAt": "2026-11-25T22:53:00.000Z"
+    },
+    {
+      "id": 31,
+      "title": "Write post-mortem for November outage",
+      "description": "Timeline, root cause, impact and action items.",
+      "status": "done",
+      "priority": "high",
+      "dueDate": "2026-12-07",
+      "assigneeId": 7,
+      "createdAt": "2026-11-24T01:23:00.000Z",
+      "updatedAt": "2026-12-06T08:18:51.945Z"
+    },
+    {
+      "id": 32,
+      "title": "Improve search relevance for tasks",
+      "description": "Weight title matches above description matches.",
+      "status": "done",
+      "priority": "urgent",
+      "dueDate": "2026-12-17",
+      "assigneeId": 9,
+      "createdAt": "2026-11-16T21:57:00.000Z",
+      "updatedAt": "2026-12-07T00:53:44.852Z"
+    },
+    {
+      "id": 33,
+      "title": "Add skeleton loaders to settings pages",
+      "description": "Match final layout to avoid content shift.",
+      "status": "todo",
+      "priority": "low",
+      "dueDate": "2026-12-11",
+      "assigneeId": 8,
+      "createdAt": "2026-11-21T03:27:00.000Z",
+      "updatedAt": "2026-11-21T03:27:00.000Z"
+    },
+    {
+      "id": 34,
+      "title": "Sync design tokens with Figma",
+      "description": "Automate export of tokens to the codebase.",
+      "status": "done",
+      "priority": "high",
+      "dueDate": "2026-12-22",
+      "assigneeId": 4,
+      "createdAt": "2026-10-19T21:44:00.000Z",
+      "updatedAt": "2026-12-05T04:47:55.809Z"
+    },
+    {
+      "id": 35,
+      "title": "Security review of file sharing",
+      "description": "Check link expiry, permission checks and audit logging.",
+      "status": "in_progress",
+      "priority": "high",
+      "dueDate": "2026-12-27",
+      "assigneeId": 3,
+      "createdAt": "2026-11-20T01:57:00.000Z",
+      "updatedAt": "2026-11-30T03:34:23.756Z"
+    },
+    {
+      "id": 36,
+      "title": "Localise date and number formats",
+      "description": "Use Intl APIs and the user locale setting.",
+      "status": "done",
+      "priority": "urgent",
+      "dueDate": "2026-12-22",
+      "assigneeId": 5,
+      "createdAt": "2026-11-21T21:41:00.000Z",
+      "updatedAt": "2026-12-04T07:42:02.992Z"
+    },
+    {
+      "id": 37,
+      "title": "Triage backlog bugs older than 60 days",
+      "description": "Close duplicates, re-prioritise the rest.",
+      "status": "in_progress",
+      "priority": "high",
+      "dueDate": "2026-12-09",
+      "assigneeId": 7,
+      "createdAt": "2026-11-14T18:53:00.000Z",
+      "updatedAt": "2026-12-02T05:26:51.674Z"
+    },
+    {
+      "id": 38,
+      "title": "Set up staging environment seed data",
+      "description": "Realistic anonymised dataset for demos and QA.",
+      "status": "todo",
+      "priority": "medium",
+      "dueDate": "2026-12-13",
+      "assigneeId": 3,
+      "createdAt": "2026-10-25T20:00:00.000Z",
+      "updatedAt": "2026-10-25T20:00:00.000Z"
+    },
+    {
+      "id": 39,
+      "title": "Add bulk status update",
+      "description": "Select multiple tasks and change status in one action.",
+      "status": "in_progress",
+      "priority": "high",
+      "dueDate": "2027-01-08",
+      "assigneeId": 3,
+      "createdAt": "2026-11-19T02:02:00.000Z",
+      "updatedAt": "2026-12-01T01:44:48.766Z"
+    },
+    {
+      "id": 40,
+      "title": "Measure Core Web Vitals in production",
+      "description": "Add RUM reporting and a weekly dashboard.",
+      "status": "done",
+      "priority": "high",
+      "dueDate": "2026-11-19",
+      "assigneeId": 6,
+      "createdAt": "2026-11-16T00:48:00.000Z",
+      "updatedAt": "2026-12-01T03:01:08.853Z"
+    },
+    {
+      "id": 41,
+      "title": "Write unit tests for permissions module",
+      "description": "Cover role inheritance and resource overrides.",
+      "status": "done",
+      "priority": "urgent",
+      "dueDate": "2026-12-12",
+      "assigneeId": 8,
+      "createdAt": "2026-10-29T02:08:00.000Z",
+      "updatedAt": "2026-11-29T12:34:22.463Z"
+    },
+    {
+      "id": 42,
+      "title": "Design team workload view",
+      "description": "Visualise open tasks per assignee and highlight overload.",
+      "status": "in_review",
+      "priority": "urgent",
+      "dueDate": "2026-11-29",
+      "assigneeId": 2,
+      "createdAt": "2026-11-01T02:20:00.000Z",
+      "updatedAt": "2026-12-05T13:23:56.944Z"
+    },
+    {
+      "id": 43,
+      "title": "Upgrade Node runtime to the current LTS",
+      "description": "Update Docker images, CI and engines field.",
+      "status": "todo",
+      "priority": "medium",
+      "dueDate": "2026-12-05",
+      "assigneeId": 9,
+      "createdAt": "2026-11-22T19:30:00.000Z",
+      "updatedAt": "2026-12-01T12:51:38.765Z"
+    },
+    {
+      "id": 44,
+      "title": "Review analytics event naming",
+      "description": "Consolidate inconsistent event names before the Q1 report.",
+      "status": "todo",
+      "priority": "high",
+      "dueDate": "2026-12-31",
+      "assigneeId": 7,
+      "createdAt": "2026-10-20T00:34:00.000Z",
+      "updatedAt": "2026-10-20T00:34:00.000Z"
+    },
+    {
+      "id": 45,
+      "title": "Add optimistic updates to comments",
+      "description": "Show the comment immediately and roll back on error.",
+      "status": "done",
+      "priority": "urgent",
+      "dueDate": "2026-12-07",
+      "assigneeId": 2,
+      "createdAt": "2026-11-22T01:48:00.000Z",
+      "updatedAt": "2026-12-02T19:04:09.466Z"
+    },
+    {
+      "id": 46,
+      "title": "Plan holiday on-call rotation",
+      "description": "Cover 20 Dec – 5 Jan with two people per week.",
+      "status": "done",
+      "priority": "medium",
+      "dueDate": "2026-12-07",
+      "assigneeId": 6,
+      "createdAt": "2026-11-08T22:46:00.000Z",
+      "updatedAt": "2026-11-27T23:38:06.650Z"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "Shaan Baidya",
+      "email": "shaan.baidya@example.com",
+      "role": "Frontend Engineer"
+    },
+    {
+      "id": 2,
+      "name": "Aarav Shrestha",
+      "email": "aarav.shrestha@example.com",
+      "role": "Engineering Lead"
+    },
+    {
+      "id": 3,
+      "name": "Suman Karki",
+      "email": "suman.karki@example.com",
+      "role": "Backend Engineer"
+    },
+    {
+      "id": 4,
+      "name": "Prakriti Sharma",
+      "email": "prakriti.sharma@example.com",
+      "role": "Product Designer"
+    },
+    {
+      "id": 5,
+      "name": "Anisha Maharjan",
+      "email": "anisha.maharjan@example.com",
+      "role": "Product Manager"
+    },
+    {
+      "id": 6,
+      "name": "Bibek Adhikari",
+      "email": "bibek.adhikari@example.com",
+      "role": "QA Engineer"
+    },
+    {
+      "id": 7,
+      "name": "Nischal Shakya",
+      "email": "nischal.shakya@example.com",
+      "role": "DevOps Engineer"
+    },
+    {
+      "id": 8,
+      "name": "Rojina Thapa",
+      "email": "rojina.thapa@example.com",
+      "role": "UX Researcher"
+    },
+    {
+      "id": 9,
+      "name": "Samir Joshi",
+      "email": "samir.joshi@example.com",
+      "role": "Backend Engineer"
+    },
+    {
+      "id": 10,
+      "name": "Aayush Basnet",
+      "email": "aayush.basnet@example.com",
+      "role": "Data Analyst"
+    }
+  ]
+}

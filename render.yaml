@@ -1,0 +1,18 @@
+# Render Blueprint for the mock REST API (json-server + custom middleware).
+# Free web services sleep after ~15 min idle; the first request wakes them.
+services:
+  - type: web
+    name: taskboard-api
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: node server/index.ts
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      # Start every deploy/restart from the pristine seed data.
+      - key: RESET_DB
+        value: "true"
+      - key: MOCK_DELAY_MS
+        value: "250"
